@@ -59,16 +59,18 @@ No time for 217 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [Research and monitoring](#research-and-monitoring) · 33<br><sub>[Science and academic skills](#science-and-academic-skills) · [News and trend monitoring](#news-and-trend-monitoring) · [Simulation and forecasting](#simulation-and-forecasting)</sub>
-- [Finance and trading](#finance-and-trading) · 55<br><sub>[LLM trading and investing agents](#llm-trading-and-investing-agents) · [Machine learning for markets](#machine-learning-for-markets) · [Finance skills and data for agents](#finance-skills-and-data-for-agents)</sub>
-- [Marketing and growth](#marketing-and-growth) · 56<br><sub>[SEO and AI search](#seo-and-ai-search) · [Content and social](#content-and-social) · [Marketing packs, ads and sales](#marketing-packs-ads-and-sales)</sub>
-- [Office, documents and data](#office-documents-and-data) · 33<br><sub>[AI office suites and inbox agents](#ai-office-suites-and-inbox-agents) · [Talk to your data](#talk-to-your-data) · [AI for IT and ops](#ai-for-it-and-ops)</sub>
-- [Careers and education](#careers-and-education) · 24<br><sub>[Jobs and hiring](#jobs-and-hiring) · [Tutors and classrooms](#tutors-and-classrooms) · [Founders and strategy](#founders-and-strategy)</sub>
-- [Industries](#industries) · 16<br><sub>[Health and law](#health-and-law) · [Commerce, real estate and support](#commerce-real-estate-and-support)</sub>
+- [Research and monitoring](#research-and-monitoring) · 33 · AI OS 3/5<br><sub>[Science and academic skills](#science-and-academic-skills) · [News and trend monitoring](#news-and-trend-monitoring) · [Simulation and forecasting](#simulation-and-forecasting)</sub>
+- [Finance and trading](#finance-and-trading) · 55 · AI OS 2/5<br><sub>[LLM trading and investing agents](#llm-trading-and-investing-agents) · [Machine learning for markets](#machine-learning-for-markets) · [Finance skills and data for agents](#finance-skills-and-data-for-agents)</sub>
+- [Marketing and growth](#marketing-and-growth) · 56 · AI OS 3/5<br><sub>[SEO and AI search](#seo-and-ai-search) · [Content and social](#content-and-social) · [Marketing packs, ads and sales](#marketing-packs-ads-and-sales)</sub>
+- [Office, documents and data](#office-documents-and-data) · 33 · AI OS 3/5<br><sub>[AI office suites and inbox agents](#ai-office-suites-and-inbox-agents) · [Talk to your data](#talk-to-your-data) · [AI for IT and ops](#ai-for-it-and-ops)</sub>
+- [Careers and education](#careers-and-education) · 24 · AI OS 2/5<br><sub>[Jobs and hiring](#jobs-and-hiring) · [Tutors and classrooms](#tutors-and-classrooms) · [Founders and strategy](#founders-and-strategy)</sub>
+- [Industries](#industries) · 16 · AI OS 2/5<br><sub>[Health and law](#health-and-law) · [Commerce, real estate and support](#commerce-real-estate-and-support)</sub>
 
 ## Research and monitoring
 
 Find, read and watch so you do not have to.
+
+**AI OS Rating 3/5 · Useful.** Monitoring news and markets for the morning brief.
 
 ### Science and academic skills
 
@@ -117,6 +119,8 @@ Find, read and watch so you do not have to.
 ## Finance and trading
 
 Markets, analyzed by agents and machine learning.
+
+**AI OS Rating 2/5 · Niche.** Personal finance stays local and private.
 
 ### LLM trading and investing agents
 
@@ -187,6 +191,8 @@ Markets, analyzed by agents and machine learning.
 ## Marketing and growth
 
 Content, SEO and ads with agents that report back.
+
+**AI OS Rating 3/5 · Useful.** Content, SEO and ads for Wellux.
 
 ### SEO and AI search
 
@@ -259,6 +265,8 @@ Content, SEO and ads with agents that report back.
 
 Docs, sheets and dashboards, done by agents.
 
+**AI OS Rating 3/5 · Useful.** Docs, sheets and dashboards done by agents.
+
 ### AI office suites and inbox agents
 
 - **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** `★ 33.4k` · **Top pick.** Single-binary CLI that lets AI agents read, edit and automate Word, Excel and PowerPoint files.
@@ -307,6 +315,8 @@ Docs, sheets and dashboards, done by agents.
 
 Find the job, learn the skill.
 
+**AI OS Rating 2/5 · Niche.** Careers and learning, occasional.
+
 ### Jobs and hiring
 
 - **[career-ops](https://github.com/career-ops-hq/career-ops)** `★ 83k` · **Top pick.** Job search agent that scans job boards and scores each job 1 to 5 against your CV.
@@ -345,6 +355,8 @@ Find the job, learn the skill.
 ## Industries
 
 AI for health, law, commerce and real estate.
+
+**AI OS Rating 2/5 · Niche.** Industry tools, picked per client.
 
 ### Health and law
 
@@ -394,6 +406,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 3 archived repos are left out.
 
