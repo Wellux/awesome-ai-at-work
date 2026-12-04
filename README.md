@@ -258,6 +258,7 @@ Content, SEO and ads with agents that report back.
 - **[ads-skills](https://github.com/ivangfalco/ads-skills)** `★ 294` · Claude Code skills for LinkedIn, Meta and Google Ads with strategy files and API scripts.
 - **[gtm](https://github.com/gtm-skills/gtm)** `★ 193` · Go-to-market toolkit for AI agents covering research, intel, outreach and CRM.
 - **[ad-maker](https://github.com/context-dot-dev/ad-maker)** `★ 77` · Open-source ad generator that turns a website domain into on-brand ad creatives with an LLM.
+- **[improvado-mcp](https://github.com/tekliner/improvado-mcp)** · Compare campaign spend across ad platforms connected to an Improvado workspace.
 
 <sub><a href="#contents">back to contents</a></sub>
 
