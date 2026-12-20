@@ -268,6 +268,7 @@ Content, SEO and ads with agents that report back.
 - **[founder-marketing-skills](https://github.com/ScaleBrick/founder-marketing-skills)** `★ 96` · Skills for keyword research, growth strategy and competitor analysis, built for founders.
 - **[ad-maker](https://github.com/context-dot-dev/ad-maker)** `★ 79` · Open-source ad generator that turns a website domain into on-brand ad creatives with an LLM.
 - **[growthOS](https://github.com/melgarafael/growthOS)** `★ 68` · Bundles marketing agents, skills and MCP servers behind one /grow command for Claude Code.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 <sub><a href="#contents">back to contents</a></sub>
 
