@@ -3,7 +3,7 @@
   <img alt="Awesome AI at Work: AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries." src=".github/assets/header-hell.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="240 repos" src="https://img.shields.io/badge/repos-240-1B8DBE?style=flat-square"> <img alt="6 categories" src="https://img.shields.io/badge/categories-6-1B8DBE?style=flat-square"> <img alt="2.2M stars combined" src="https://img.shields.io/badge/stars_combined-2.2M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-19" src="https://img.shields.io/badge/updated-2026--12--19-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="240 repos" src="https://img.shields.io/badge/repos-240-1B8DBE?style=flat-square"> <img alt="6 categories" src="https://img.shields.io/badge/categories-6-1B8DBE?style=flat-square"> <img alt="2.2M stars combined" src="https://img.shields.io/badge/stars_combined-2.2M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-22" src="https://img.shields.io/badge/updated-2026--12--22-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
 
 <h3 align="center">AI for the work a business actually does.</h3>
 
@@ -39,8 +39,8 @@ No time for 240 repos? Start with these 4, one per role. Add the rest when you f
 |:--|:--|:--|
 | **Watch** | [trendFinder](https://github.com/ericciarla/trendFinder) `★ 4.1k` | Watches the X accounts and websites you pick and pings Slack or Discord when a trend breaks |
 | **Analyze** | [WrenAI](https://github.com/Canner/WrenAI) `★ 18.6k` | Answers plain-language data questions with governed SQL and charts |
-| **Grow** | [marketingskills](https://github.com/coreyhaines31/marketingskills) `★ 67.1k` | Gives coding agents skills for CRO, copy, SEO and growth |
-| **Deliver** | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) `★ 34.1k` | Lets agents read, edit and automate Word, Excel and PowerPoint files |
+| **Grow** | [marketingskills](https://github.com/coreyhaines31/marketingskills) `★ 67.7k` | Gives coding agents skills for CRO, copy, SEO and growth |
+| **Deliver** | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) `★ 34.2k` | Lets agents read, edit and automate Word, Excel and PowerPoint files |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/map-dunkel.svg">
@@ -64,21 +64,21 @@ Find, read and watch so you do not have to.
 
 ### Science and academic skills
 
-- **[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** `★ 60.9k` · **Top pick.** 177 agent skills and 100+ databases for biology, chemistry, medicine and drug discovery.
-- **[academic-research-skills](https://github.com/Imbad0202/academic-research-skills)** `★ 61.1k` · Claude Code skills that take academic work from research to writing, review and revision.
-- **[academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex)** `★ 15.9k` · Codex-native skills for human-in-the-loop academic research workflows.
-- **[AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** `★ 15.3k` · Open-source library of skills for AI research and engineering work.
+- **[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** `★ 61.3k` · **Top pick.** 177 agent skills and 100+ databases for biology, chemistry, medicine and drug discovery.
+- **[academic-research-skills](https://github.com/Imbad0202/academic-research-skills)** `★ 61.4k` · Claude Code skills that take academic work from research to writing, review and revision.
+- **[academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex)** `★ 16k` · Codex-native skills for human-in-the-loop academic research workflows.
+- **[AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** `★ 15.4k` · Open-source library of skills for AI research and engineering work.
 - **[paper-qa](https://github.com/Future-House/paper-qa)** `★ 9.8k` · High-accuracy RAG that answers questions from scientific documents with citations.
-- **[Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills)** `★ 9.1k` · Skill package for writing ML, computer vision and NLP papers with coding agents.
-- **[Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills)** `★ 5.6k` · Curated collection of 23,000+ agent skills for empirical research in eight social sciences.
+- **[Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills)** `★ 9.2k` · Skill package for writing ML, computer vision and NLP papers with coding agents.
+- **[Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills)** `★ 5.7k` · Curated collection of 23,000+ agent skills for empirical research in eight social sciences.
 - **[openscience](https://github.com/synthetic-sciences/openscience)** `★ 4.5k` · Open-source AI workbench for scientific research.
-- **[aipoch/open-science](https://github.com/aipoch/open-science)** `★ 4k` · Local-first, model-agnostic desktop workbench for scientific research and agent workflows.
+- **[aipoch/open-science](https://github.com/aipoch/open-science)** `★ 4.1k` · Local-first, model-agnostic desktop workbench for scientific research and agent workflows.
 - **[science-skills](https://github.com/google-deepmind/science-skills)** `★ 3.9k` · Google DeepMind skills for agentic science that draw on AlphaGenome, UniProt and 30+ databases.
 - **[openfold](https://github.com/aqlaboratory/openfold)** `★ 3.5k` · Trainable, memory-efficient PyTorch reproduction of AlphaFold 2 for protein structure.
-- **[scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill)** `★ 3.1k` · Claude Code skill that makes publication-grade figures for scientific papers.
+- **[scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill)** `★ 3.2k` · Claude Code skill that makes publication-grade figures for scientific papers.
 - **[papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero)** `★ 2.7k` · Zotero plugin to chat with PDFs and search your whole library using 30+ LLMs.
 - **[medical-research-skills](https://github.com/aipoch/medical-research-skills)** `★ 2.2k` · Hundreds of agent skills for medical research, from protocol design to data analysis.
-- **[ai4s-research/open-science](https://github.com/ai4s-research/open-science)** `★ 2.1k` · Desktop research workbench for AI science tasks, built on agent skills and MCP.
+- **[ai4s-research/open-science](https://github.com/ai4s-research/open-science)** `★ 2.2k` · Desktop research workbench for AI science tasks, built on agent skills and MCP.
 - **[evil-read-arxiv](https://github.com/juliye2025/evil-read-arxiv)** `★ 1.8k` · Claude Code and Obsidian workflow for reading arXiv papers quickly.
 - **[DeepPaperNote](https://github.com/917Dhj/DeepPaperNote)** `★ 1.6k` · Agent skill that deep-reads a single paper and writes Obsidian-style research notes.
 - **[humanities-thesis-skill](https://github.com/ganzhi-black/humanities-thesis-skill)** `★ 1.1k` · Skill for writing humanities theses from topic selection to publication.
@@ -90,19 +90,19 @@ Find, read and watch so you do not have to.
 
 ### News and trend monitoring
 
-- **[TrendRadar](https://github.com/sansan0/TrendRadar)** `★ 64.5k` · **Top pick.** Trend monitor for 11 Chinese hot lists and your RSS feeds, with keyword filters and AI briefs.
-- **[worldmonitor](https://github.com/koala73/worldmonitor)** `★ 95.6k` · Real-time global news dashboard with AI-powered aggregation.
-- **[AIHOT](https://github.com/KKKKhazix/AIHOT)** `★ 12.3k` · Website framework that finds trending topics and writes a daily digest from your own sources.
+- **[TrendRadar](https://github.com/sansan0/TrendRadar)** `★ 64.6k` · **Top pick.** Trend monitor for 11 Chinese hot lists and your RSS feeds, with keyword filters and AI briefs.
+- **[worldmonitor](https://github.com/koala73/worldmonitor)** `★ 96k` · Real-time global news dashboard with AI-powered aggregation.
+- **[AIHOT](https://github.com/KKKKhazix/AIHOT)** `★ 12.4k` · Website framework that finds trending topics and writes a daily digest from your own sources.
 - **[Crucix](https://github.com/calesthio/Crucix)** `★ 12.3k` · Personal intelligence agent that watches the world through many data sources.
 - **[trendFinder](https://github.com/ericciarla/trendFinder)** `★ 4.1k` · AI tool that tracks trending topics on social media and the web.
 - **[clawfeed](https://github.com/kevinho/clawfeed)** `★ 2.4k` · AI news digest with structured summaries from Twitter and RSS feeds, plus a web dashboard.
 - **[gpt-newspaper](https://github.com/rotemweiss57/gpt-newspaper)** `★ 1.5k` · GPT-based autonomous agent that creates personalized newspapers tailored to user preferences.
 - **[auto-news](https://github.com/finaldie/auto-news)** `★ 915` · Personal news aggregator that combines multiple sources with an LLM (ChatGPT, Gemini, Ollama).
-- **[webdog](https://github.com/context-dot-dev/webdog)** `★ 117` · AI-native website change monitoring.
+- **[webdog](https://github.com/context-dot-dev/webdog)** `★ 118` · AI-native website change monitoring.
 
 ### Simulation and forecasting
 
-- **[MiroFish](https://github.com/666ghj/MiroFish)** `★ 88.4k` · **Top pick.** Swarm-intelligence engine of LLM agents that simulates scenarios to forecast outcomes.
+- **[MiroFish](https://github.com/666ghj/MiroFish)** `★ 88.6k` · **Top pick.** Swarm-intelligence engine of LLM agents that simulates scenarios to forecast outcomes.
 - **[MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline)** `★ 2.8k` · English fork of MiroFish: offline multi-agent simulation and prediction on Neo4j and Ollama.
 - **[mirofish-cli](https://github.com/SCTY-Inc/mirofish-cli)** `★ 334` · Command-line multi-agent prediction engine that simulates scenarios in a digital sandbox.
 
@@ -116,35 +116,35 @@ Markets, analyzed by agents and machine learning.
 
 ### LLM trading and investing agents
 
-- **[TradingAgents](https://github.com/TauricResearch/TradingAgents)** `★ 126.7k` · **Top pick.** Multi-agent LLM framework for financial trading.
-- **[daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** `★ 77.6k` · LLM-driven multi-market stock analysis with live quotes, news, a decision dashboard and push alerts.
-- **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** `★ 40.3k` · Personal trading agent with multi-agent analysis, backtesting and MCP support.
+- **[TradingAgents](https://github.com/TauricResearch/TradingAgents)** `★ 127k` · **Top pick.** Multi-agent LLM framework for financial trading.
+- **[daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** `★ 78.2k` · LLM-driven multi-market stock analysis with live quotes, news, a decision dashboard and push alerts.
+- **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** `★ 41.8k` · Personal trading agent with multi-agent analysis, backtesting and MCP support.
 - **[dexter](https://github.com/virattt/dexter)** `★ 28.1k` · Autonomous agent that runs deep financial research.
 - **[FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)** `★ 21.8k` · Open-source financial large language models, with trained weights released on Hugging Face.
-- **[QuantDinger](https://github.com/OpenByteInc/QuantDinger)** `★ 14.5k` · Open-source AI trading OS for strategy research, backtesting and paper or live trading.
+- **[QuantDinger](https://github.com/OpenByteInc/QuantDinger)** `★ 14.6k` · Open-source AI trading OS for strategy research, backtesting and paper or live trading.
 - **[OpenAlice](https://github.com/TraderAlice/OpenAlice)** `★ 7.6k` · AI trading agent covering equities, crypto, commodities, forex and macro.
 - **[AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge)** `★ 6.8k` · Swarm of AI agents that automates market analysis, risk management and trade execution.
-- **[TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock)** `★ 4.2k` · Multi-agent LLM research framework for A-shares with seven analysts and a bull-bear debate.
+- **[TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock)** `★ 4.3k` · Multi-agent LLM research framework for A-shares with seven analysts and a bull-bear debate.
 - **[jev-trader](https://github.com/jarrodwatts/jev-trader)** `★ 3.2k` · Bot that makes one AI trade decision per Monad block with Jev on the Kuru MON-USDC market.
 - **[QuantHarness](https://github.com/Y-Research-SBU/QuantHarness)** `★ 2.9k` · Official code for QuantHarness, price-driven multi-agent LLMs for high-frequency trading.
 - **[LangAlpha](https://github.com/ginlix-ai/LangAlpha)** `★ 2.4k` · Agent workbench for financial market research, built on LangChain with MCP tools and skills.
 - **[ai-market-maker](https://github.com/olaxbt/ai-market-maker)** `★ 2.1k` · Agentic AI hedge fund system for crypto trading using multiple agents.
 - **[ai-financial-agent](https://github.com/virattt/ai-financial-agent)** `★ 2k` · Financial agent for investment research.
 - **[QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha)** `★ 1.7k` · LLM framework that mines and evolves quantitative alpha factors with evolutionary strategies.
-- **[TradingAgents-AShare](https://github.com/KylinMountain/TradingAgents-AShare)** `★ 924` · Multi-agent A-share research system with 15 AI agents, live debate and Docker deployment.
-- **[QuantGPT](https://github.com/Miasyster/QuantGPT)** `★ 538` · LLM agent that designs, backtests and submits alpha factors to WorldQuant BRAIN.
-- **[vibe-investing](https://github.com/gameworkerkim/vibe-investing)** `★ 372` · LLM quant trading tools and multi-agent backtesting for US stocks and crypto.
+- **[TradingAgents-AShare](https://github.com/KylinMountain/TradingAgents-AShare)** `★ 925` · Multi-agent A-share research system with 15 AI agents, live debate and Docker deployment.
+- **[QuantGPT](https://github.com/Miasyster/QuantGPT)** `★ 541` · LLM agent that designs, backtests and submits alpha factors to WorldQuant BRAIN.
+- **[vibe-investing](https://github.com/gameworkerkim/vibe-investing)** `★ 373` · LLM quant trading tools and multi-agent backtesting for US stocks and crypto.
 - **[FriesTrader](https://github.com/YizhiSong/FriesTrader)** `★ 333` · Fully automated AI trading bot that places real orders through Robinhood's Agentic Trading.
 - **[model-trader](https://github.com/tonbistudio/model-trader)** `★ 125` · Framework that uses Claude to turn a trader's content into a screener and paper trader.
 - **[fingen](https://github.com/sullyo/fingen)** `★ 108` · Finance agent that answers with generative UI.
 
 ### Machine learning for markets
 
-- **[qlib](https://github.com/microsoft/qlib)** `★ 51.2k` · **Top pick.** AI-oriented quant investment platform that applies machine learning to quant research.
-- **[machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading)** `★ 22.5k` · Code for the book Machine Learning for Trading, from data sourcing to live execution.
+- **[qlib](https://github.com/microsoft/qlib)** `★ 51.3k` · **Top pick.** AI-oriented quant investment platform that applies machine learning to quant research.
+- **[machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading)** `★ 22.6k` · Code for the book Machine Learning for Trading, from data sourcing to live execution.
 - **[Qbot](https://github.com/UFund-Me/Qbot)** `★ 18.9k` · Locally deployed AI quant trading bot and investment research platform.
 - **[tensortrade](https://github.com/tensortrade-org/tensortrade)** `★ 7.4k` · Reinforcement learning framework for training, evaluating and deploying trading agents.
-- **[ai_quant_trade](https://github.com/charliedream1/ai_quant_trade)** `★ 6.8k` · Stock trading platform for learning, simulation and live trading, with LLMs and factor mining.
+- **[ai_quant_trade](https://github.com/charliedream1/ai_quant_trade)** `★ 6.9k` · Stock trading platform for learning, simulation and live trading, with LLMs and factor mining.
 - **[Awesome-Quant-Machine-Learning-Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading)** `★ 4.2k` · Curated list of quant and algorithmic trading resources with an emphasis on machine learning.
 - **[pybroker](https://github.com/edtechre/pybroker)** `★ 3.7k` · Python algorithmic trading and backtesting framework built around machine learning.
 - **[QuantMuse](https://github.com/0xemmkty/QuantMuse)** `★ 3.1k` · Quant trading system with AI-powered analysis, real-time data processing and risk management.
@@ -155,33 +155,33 @@ Markets, analyzed by agents and machine learning.
 - **[Deep-Trading](https://github.com/Rachnog/Deep-Trading)** `★ 1.5k` · Deep learning experiments for algorithmic trading.
 - **[stock-analysis-engine](https://github.com/AlgoTraders/stock-analysis-engine)** `★ 1.3k` · Backtesting stack with live market data for building and tuning deep-learning trading algorithms.
 - **[panda_quantflow](https://github.com/PandaAI-Tech/panda_quantflow)** `★ 1.1k` · Visual workflow platform for quant research with machine learning, factor analysis and backtests.
-- **[ChatGPT_Trading_Bot](https://github.com/llSourcell/ChatGPT_Trading_Bot)** `★ 968` · Code for Siraj Raval's ChatGPT Trading Bot video, a FinRL reinforcement learning notebook.
-- **[StockPredictionRNN](https://github.com/dzitkowskik/StockPredictionRNN)** `★ 831` · High-frequency trading price prediction using LSTM neural networks.
+- **[ChatGPT_Trading_Bot](https://github.com/llSourcell/ChatGPT_Trading_Bot)** `★ 969` · Code for Siraj Raval's ChatGPT Trading Bot video, a FinRL reinforcement learning notebook.
+- **[StockPredictionRNN](https://github.com/dzitkowskik/StockPredictionRNN)** `★ 832` · High-frequency trading price prediction using LSTM neural networks.
 - **[artificial-intelligence-for-trading](https://github.com/udacity/artificial-intelligence-for-trading)** `★ 778` · Course content for Udacity's AI in Trading nanodegree.
 - **[AI-for-Trading](https://github.com/purvasingh96/AI-for-Trading)** `★ 414` · Notes and Python projects on AI and finance, from alpha factors to backtesting.
 - **[crypto-trading-ai-bot-basic](https://github.com/gdemos01/crypto-trading-ai-bot-basic)** `★ 304` · Basic crypto bot that trains a model to predict price moves and runs trading simulations.
-- **[python-ai-trading-system](https://github.com/ruromgar/python-ai-trading-system)** `★ 251` · Code for a tutorial on building a fully automated AI-based trading system with Python.
+- **[python-ai-trading-system](https://github.com/ruromgar/python-ai-trading-system)** `★ 252` · Code for a tutorial on building a fully automated AI-based trading system with Python.
 
 ### Finance skills and data for agents
 
-- **[financial-services](https://github.com/anthropics/financial-services)** `★ 42k` · **Top pick.** Reference Claude agents, skills and connectors for banking, research, private equity and wealth.
-- **[day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)** `★ 12.6k` · Claude skills for day trading that scan charts, track news and replay trade outcomes.
-- **[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)** `★ 11.1k` · Claude Code skills for equity investors and traders, from market analysis to screeners.
+- **[financial-services](https://github.com/anthropics/financial-services)** `★ 42.1k` · **Top pick.** Reference Claude agents, skills and connectors for banking, research, private equity and wealth.
+- **[day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)** `★ 12.9k` · Claude skills for day trading that scan charts, track news and replay trade outcomes.
+- **[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)** `★ 11.2k` · Claude Code skills for equity investors and traders, from market analysis to screeners.
 - **[Vibe-Research](https://github.com/simonlin1212/Vibe-Research)** `★ 4.3k` · Research workbench for A-share, US and HK stocks with daily reviews, backtests and reports.
 - **[serenity-skill](https://github.com/muxuuu/serenity-skill)** `★ 4.2k` · Agent skill for researching stocks that sit at supply-chain bottlenecks.
 - **[finance-skills](https://github.com/himself65/finance-skills)** `★ 3.7k` · Collection of skills for AI financial analysis.
-- **[AlphaGBM/skills](https://github.com/AlphaGBM/skills)** `★ 3.4k` · 29 skills that bring real-time market data and research for stocks, options and commodities.
+- **[AlphaGBM/skills](https://github.com/AlphaGBM/skills)** `★ 3.5k` · 29 skills that bring real-time market data and research for stocks, options and commodities.
 - **[quant-mind](https://github.com/LLMQuant/quant-mind)** `★ 3.3k` · Agent-native framework for extracting and retrieving knowledge in quantitative finance.
 - **[Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills)** `★ 3.2k` · Collection of free, open-source agent skills for financial analysis.
-- **[quantskills](https://github.com/quantskills/quantskills)** `★ 2.9k` · Navigation hub for open-source quant skills and agents, from data and factors to backtesting.
-- **[trader-skill](https://github.com/Jakeschincariol/trader-skill)** `★ 2.6k` · Claude skills that copy 13F investor holdings, watch news and Congress trades, and size orders.
+- **[quantskills](https://github.com/quantskills/quantskills)** `★ 3k` · Navigation hub for open-source quant skills and agents, from data and factors to backtesting.
+- **[trader-skill](https://github.com/Jakeschincariol/trader-skill)** `★ 2.7k` · Claude skills that copy 13F investor holdings, watch news and Congress trades, and size orders.
 - **[global-stock-data](https://github.com/simonlin1212/global-stock-data)** `★ 2.1k` · US and global market data kit for AI coding assistants, official sources first, no auth.
 - **[investorskills](https://github.com/questflowai/investorskills)** `★ 1.9k` · Open-source library that turns investing judgment into portable, structured skill formats.
 - **[vibe-astock](https://github.com/simonlin1212/vibe-astock)** `★ 1.3k` · A-share short-term review workbench with AI recaps, weekly reports and a trade journal.
 - **[binance-skills-hub](https://github.com/binance/binance-skills-hub)** `★ 1.3k` · Open skills marketplace giving AI agents native access to crypto.
 - **[Day1Global-Skills](https://github.com/star23/Day1Global-Skills)** `★ 1.1k` · Finance skills covering US stocks, macro markets and crypto.
-- **[OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill)** `★ 751` · Agent skill encoding ICT and smart-money concepts trading knowledge for coding agents.
-- **[agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills)** `★ 651` · 68 agent skills covering trading, DeFi and quantitative finance analysis.
+- **[OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill)** `★ 753` · Agent skill encoding ICT and smart-money concepts trading knowledge for coding agents.
+- **[agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills)** `★ 655` · 68 agent skills covering trading, DeFi and quantitative finance analysis.
 - **[trading-skills](https://github.com/roman-rr/trading-skills)** `★ 136` · Skills that give Claude Code, Codex and Cursor live crypto trading signals with reasoning.
 - **[100x-credit-monitoring](https://github.com/100xopensource/100x-credit-monitoring)** `★ 25` · Claude Cowork plugin that turns borrower reports and loan files into a credit workbook and memo.
 
@@ -195,21 +195,21 @@ Content, SEO and ads with agents that report back.
 
 ### SEO and AI search
 
-- **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** `★ 36.2k` · **Top pick.** Claude Code SEO skill with sub-skills and sub-agents for technical SEO, E-E-A-T, schema and GEO.
-- **[open-seo](https://github.com/every-app/open-seo)** `★ 30.9k` · Open-source Semrush and Ahrefs alternative built for you and your AI agent, with MCP and skills.
-- **[open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)** `★ 12.7k` · Claude skills for SEO audits, keyword research and AI referral analysis via an MCP connector.
+- **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** `★ 36.5k` · **Top pick.** Claude Code SEO skill with sub-skills and sub-agents for technical SEO, E-E-A-T, schema and GEO.
+- **[open-seo](https://github.com/every-app/open-seo)** `★ 31.1k` · Open-source Semrush and Ahrefs alternative built for you and your AI agent, with MCP and skills.
+- **[open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)** `★ 13.1k` · Claude skills for SEO audits, keyword research and AI referral analysis via an MCP connector.
 - **[geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude)** `★ 12.4k` · Claude Code skill for AI-search SEO: citability scoring, AI crawler checks and PDF reports.
-- **[niubigeo](https://github.com/Albert-Weasker/niubigeo)** `★ 11.2k` · Open-source reports on how brands appear in AI search answers, with competitor comparisons.
+- **[niubigeo](https://github.com/Albert-Weasker/niubigeo)** `★ 11.3k` · Open-source reports on how brands appear in AI search answers, with competitor comparisons.
 - **[notfair-plugin](https://github.com/nowork-studio/notfair-plugin)** `★ 4.4k` · Open-source SEO, GEO and marketing skills for AI agents.
 - **[GEOFlow](https://github.com/yaojingang/GEOFlow)** `★ 4.3k` · GEO content engineering and multi-site distribution platform with AI quality inspection.
 - **[aso-skills](https://github.com/appeeky/aso-skills)** `★ 2.4k` · Agent skills for App Store optimization: keyword research, metadata and competitor analysis.
 - **[gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills)** `★ 1.4k` · Claude Code skill that improves a website's AEO and GEO scores.
-- **[Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master)** `★ 609` · Prompt pack built from Google's SEO docs that audits every page of a site in your AI assistant.
-- **[saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents)** `★ 590` · Provides agent skills for SaaS growth tasks such as SEO research and social analysis.
-- **[superseo-skills](https://github.com/inhouseseo/superseo-skills)** `★ 445` · 11 Claude skills for SEO, from page audits and linkbuilding to E-E-A-T audits.
-- **[seo-os](https://github.com/AgriciDaniel/seo-os)** `★ 169` · Local-first operating system for an SEO agency, built on claude-seo specialists.
+- **[Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master)** `★ 611` · Prompt pack built from Google's SEO docs that audits every page of a site in your AI assistant.
+- **[saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents)** `★ 591` · Provides agent skills for SaaS growth tasks such as SEO research and social analysis.
+- **[superseo-skills](https://github.com/inhouseseo/superseo-skills)** `★ 447` · 11 Claude skills for SEO, from page audits and linkbuilding to E-E-A-T audits.
+- **[seo-os](https://github.com/AgriciDaniel/seo-os)** `★ 170` · Local-first operating system for an SEO agency, built on claude-seo specialists.
 - **[legends-geogrid](https://github.com/avalonreset/legends-geogrid)** `★ 76` · Agent-first Google Maps rank checker, local rank tracker and Business Profile audit studio.
-- **[ai-seo-audit](https://github.com/context-dot-dev/ai-seo-audit)** `★ 48` · Free auditor for AI SEO and GEO.
+- **[ai-seo-audit](https://github.com/context-dot-dev/ai-seo-audit)** `★ 49` · Free auditor for AI SEO and GEO.
 - **[RankWise](https://github.com/MADEVAL/RankWise)** `★ 48` · Prompt system that writes, rewrites and audits SEO content against 49 ranking factors.
 - **[geo-skills](https://github.com/TheSmokeDev/geo-skills)** `★ 34` · 29 free GEO and AI-search agent skills plus a CLI for audits, citability and AI crawlers.
 - **[local-seo-brain](https://github.com/AI-Marketing-Hub/local-seo-brain)** `★ 32` · Plain-language local SEO guide with an approval-first workflow for local businesses and agencies.
@@ -217,8 +217,8 @@ Content, SEO and ads with agents that report back.
 
 ### Content and social
 
-- **[postiz-app](https://github.com/gitroomhq/postiz-app)** `★ 44.1k` · Social media platform for scheduling, automating and analyzing posts, also driven from AI agents.
-- **[social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills)** `★ 9.7k` · Agent skills for social media research: outlier posts, comment mining and competitor teardowns.
+- **[postiz-app](https://github.com/gitroomhq/postiz-app)** `★ 44.3k` · Social media platform for scheduling, automating and analyzing posts, also driven from AI agents.
+- **[social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills)** `★ 9.9k` · Agent skills for social media research: outlier posts, comment mining and competitor teardowns.
 - **[cheat-on-content](https://github.com/XBuilderLAB/cheat-on-content)** `★ 7.8k` · Skill workflow that turns every post into a calibrated experiment with scoring and prediction.
 - **[linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** `★ 6.7k` · Twelve Claude Code and Codex skills for writing human-sounding LinkedIn posts and comments.
 - **[RedInk](https://github.com/HisMax/RedInk)** `★ 5.8k` · Generator for Xiaohongshu image-and-text posts based on Nano Banana Pro.
@@ -228,18 +228,18 @@ Content, SEO and ads with agents that report back.
 - **[newsjack](https://github.com/elvisun/newsjack)** `★ 1.8k` · PR skills for agents: spot news worth reacting to, then draft angles, pitches and fact checks.
 - **[trypost](https://github.com/trypostit/trypost)** `★ 1.7k` · Open-source social media scheduler that agents publish to through MCP or the REST API.
 - **[ALwrity](https://github.com/ALwrity/ALwrity)** `★ 1.2k` · Marketing platform with AI content planning, generation, SEO tools and social publishing.
-- **[affiliate-skills](https://github.com/Affitor/affiliate-skills)** `★ 852` · 50 agent skills for affiliate marketing that research content, write posts and make infographics.
-- **[self-media-content-workflow](https://github.com/yanhua1010/self-media-content-workflow)** `★ 787` · Provides modular agent skills for briefs, trend research, platform copy and publishing.
-- **[blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills)** `★ 716` · Agent skills for social media content strategy, creation and analysis on text-first platforms.
-- **[social-media-skills/skills](https://github.com/social-media-skills/skills)** `★ 626` · Supplies 106 agent skills for social media strategy, writing, video, design and analytics.
-- **[youtubepro](https://github.com/AgriciDaniel/youtubepro)** `★ 458` · Local-first YouTube workbench for research, AI insights, script writing and thumbnails.
+- **[affiliate-skills](https://github.com/Affitor/affiliate-skills)** `★ 869` · 50 agent skills for affiliate marketing that research content, write posts and make infographics.
+- **[self-media-content-workflow](https://github.com/yanhua1010/self-media-content-workflow)** `★ 790` · Provides modular agent skills for briefs, trend research, platform copy and publishing.
+- **[blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills)** `★ 718` · Agent skills for social media content strategy, creation and analysis on text-first platforms.
+- **[social-media-skills/skills](https://github.com/social-media-skills/skills)** `★ 647` · Supplies 106 agent skills for social media strategy, writing, video, design and analytics.
+- **[youtubepro](https://github.com/AgriciDaniel/youtubepro)** `★ 459` · Local-first YouTube workbench for research, AI insights, script writing and thumbnails.
 - **[hunter-ai-content-factory](https://github.com/Pangu-Immortal/hunter-ai-content-factory)** `★ 411` · Collects trending topics, has AI choose what to write, then generates and publishes articles.
-- **[head-of-content](https://github.com/bradautomates/head-of-content)** `★ 347` · Social media content research and marketing skills for Claude Code and Cowork.
+- **[head-of-content](https://github.com/bradautomates/head-of-content)** `★ 348` · Social media content research and marketing skills for Claude Code and Cowork.
 - **[AutoGPT-Social](https://github.com/WillReynolds5/AutoGPT-Social)** `★ 345` · Autonomous Instagram bot that creates and optimizes posts to maximize engagement.
 - **[youpac-ai](https://github.com/michaelshimeles/youpac-ai)** `★ 331` · AI assistant that turns uploaded videos into YouTube titles, descriptions, thumbnails and posts.
-- **[content-ideas](https://github.com/bradautomates/content-ideas)** `★ 287` · Tracks competitors on X, Instagram, TikTok and YouTube and turns top posts into content ideas.
+- **[content-ideas](https://github.com/bradautomates/content-ideas)** `★ 288` · Tracks competitors on X, Instagram, TikTok and YouTube and turns top posts into content ideas.
 - **[social-agents](https://github.com/kevinbadi/social-agents)** `★ 114` · Open-source agent harness that runs a creator's posting, replies and analytics.
-- **[youtube-marketing-skills](https://github.com/adityaarsharma/youtube-marketing-skills)** `★ 107` · YouTube growth toolkit with 21 AI commands and a live channel MCP server.
+- **[youtube-marketing-skills](https://github.com/adityaarsharma/youtube-marketing-skills)** `★ 108` · YouTube growth toolkit with 21 AI commands and a live channel MCP server.
 - **[codex-marketing-skills](https://github.com/rbrown101010/codex-marketing-skills)** `★ 99` · Codex skills for creators and marketing work.
 - **[AI-Content-Engine](https://github.com/vincentchan/AI-Content-Engine)** `★ 82` · Claude Code content engine for research, ideation and drafting, based on Dan Koe's framework.
 - **[content-vault](https://github.com/timscheuerai/content-vault)** `★ 51` · 14 Claude Code skills and a Notion template that run a content engine for LinkedIn, X and YouTube.
@@ -248,26 +248,26 @@ Content, SEO and ads with agents that report back.
 
 ### Marketing packs, ads and sales
 
-- **[marketingskills](https://github.com/coreyhaines31/marketingskills)** `★ 67.1k` · **Top pick.** Marketing skills for coding agents: CRO, copywriting, SEO, analytics and growth engineering.
+- **[marketingskills](https://github.com/coreyhaines31/marketingskills)** `★ 67.7k` · **Top pick.** Marketing skills for coding agents: CRO, copywriting, SEO, analytics and growth engineering.
 - **[claude-ads](https://github.com/AgriciDaniel/claude-ads)** `★ 11.9k` · Claude Code skill for source-grounded paid-media audits and reports across 12 ad platforms.
-- **[marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills)** `★ 9.8k` · 49 free marketing skills for Claude covering ads, SEO and AI visibility.
+- **[marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills)** `★ 10.1k` · 49 free marketing skills for Claude covering ads, SEO and AI visibility.
 - **[OpenOutreach](https://github.com/eracle/OpenOutreach)** `★ 4.1k` · Self-hosted AI agent that finds B2B leads for your product, explains each fit and emails them.
 - **[ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills)** `★ 4k` · Open-source skills for growth experiments, sales pipeline, content ops, outbound and SEO.
 - **[aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills)** `★ 3.3k` · 120 marketing skills for SEO, social, email, paid and launch work, as a plugin or an 8-bot team.
-- **[ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude)** `★ 3k` · Marketing skill suite for Claude Code covering site audits, copy, email, ads and client reports.
+- **[ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude)** `★ 3.1k` · Marketing skill suite for Claude Code covering site audits, copy, email, ads and client reports.
 - **[SalesGPT](https://github.com/filip-michalsky/SalesGPT)** `★ 2.8k` · Context-aware AI sales agent that automates sales outreach.
 - **[arcads-claude-code-mrpaidsocial](https://github.com/mrpaidsocial/arcads-claude-code-mrpaidsocial)** `★ 1.7k` · Agent skills, a prompt library and a Cursor or Claude workspace for the Arcads video-ad API.
 - **[goose-skills](https://github.com/gooseworks-ai/goose-skills)** `★ 1.4k` · Growth and go-to-market skills and data APIs for ads, social, content, lead gen and SEO.
-- **[advertising-skills](https://github.com/realkimbarrett/advertising-skills)** `★ 797` · Skills for OpenClaw, Claude Code and other agents on direct response, paid ads and funnels.
-- **[sales-outreach-automation-langgraph](https://github.com/kaymen99/sales-outreach-automation-langgraph)** `★ 425` · LangGraph agents that research, qualify and contact sales leads with personalized messages.
+- **[advertising-skills](https://github.com/realkimbarrett/advertising-skills)** `★ 798` · Skills for OpenClaw, Claude Code and other agents on direct response, paid ads and funnels.
+- **[sales-outreach-automation-langgraph](https://github.com/kaymen99/sales-outreach-automation-langgraph)** `★ 427` · LangGraph agents that research, qualify and contact sales leads with personalized messages.
 - **[ads-skills](https://github.com/ivangfalco/ads-skills)** `★ 304` · Claude Code skills for LinkedIn, Meta and Google Ads with strategy files and API scripts.
-- **[awesome-ai-lead-generation](https://github.com/toofast1/awesome-ai-lead-generation)** `★ 216` · Curates AI tools for finding customers, social listening and automated outreach.
+- **[awesome-ai-lead-generation](https://github.com/toofast1/awesome-ai-lead-generation)** `★ 217` · Curates AI tools for finding customers, social listening and automated outreach.
 - **[gtm](https://github.com/gtm-skills/gtm)** `★ 201` · Go-to-market toolkit for AI agents covering research, intel, outreach and CRM.
 - **[meta-automation](https://github.com/sunmughan/meta-automation)** `★ 164` · Automates AI lead discovery and chat outreach on Threads and Instagram via browser.
 - **[growth-marketing-os](https://github.com/growthack88/growth-marketing-os)** `★ 141` · Marketing prompts, Claude skills, agents and growth playbooks, in English and Arabic.
 - **[founder-marketing-skills](https://github.com/ScaleBrick/founder-marketing-skills)** `★ 96` · Skills for keyword research, growth strategy and competitor analysis, built for founders.
 - **[ad-maker](https://github.com/context-dot-dev/ad-maker)** `★ 79` · Open-source ad generator that turns a website domain into on-brand ad creatives with an LLM.
-- **[growthOS](https://github.com/melgarafael/growthOS)** `★ 68` · Bundles marketing agents, skills and MCP servers behind one /grow command for Claude Code.
+- **[growthOS](https://github.com/melgarafael/growthOS)** `★ 70` · Bundles marketing agents, skills and MCP servers behind one /grow command for Claude Code.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -279,24 +279,24 @@ Docs, sheets and dashboards, done by agents.
 
 ### AI office suites and inbox agents
 
-- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** `★ 34.1k` · **Top pick.** Single-binary CLI that lets AI agents read, edit and automate Word, Excel and PowerPoint files.
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** `★ 34.2k` · **Top pick.** Single-binary CLI that lets AI agents read, edit and automate Word, Excel and PowerPoint files.
 - **[univer](https://github.com/dream-num/univer)** `★ 32.7k` · Office runtime for AI agents covering spreadsheets, docs, slides, canvas, tables and PDF.
-- **[genoffice](https://github.com/genspark-ai/genoffice)** `★ 15.4k` · Open-source AI office suite with docs, sheets and slides editors and a built-in agent.
+- **[genoffice](https://github.com/genspark-ai/genoffice)** `★ 15.6k` · Open-source AI office suite with docs, sheets and slides editors and a built-in agent.
 - **[inbox-zero](https://github.com/elie222/inbox-zero)** `★ 13.4k` · AI assistant that triages and cleans up Gmail inboxes to reach inbox zero.
 - **[agentic-inbox](https://github.com/cloudflare/agentic-inbox)** `★ 9.1k` · Self-hosted email client with an AI agent that runs entirely on Cloudflare Workers.
-- **[macro](https://github.com/macro-inc/macro)** `★ 7.1k` · Team workspace that unifies email, chat, docs, tasks, agents, calls and CRM with shared team memory.
+- **[macro](https://github.com/macro-inc/macro)** `★ 7.2k` · Team workspace that unifies email, chat, docs, tasks, agents, calls and CRM with shared team memory.
 - **[SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills)** `★ 6.1k` · Modular SenseNova skills for AI-powered office assistants and productivity workflows.
 - **[Local-File-Organizer](https://github.com/QiuYannnn/Local-File-Organizer)** `★ 3.4k` · On-device AI tool that organizes local text and image files with Llama 3.2 3B and LLaVA.
 - **[call.md](https://github.com/video-db/call.md)** `★ 2.7k` · Meeting tool that records, transcribes and analyzes calls with real-time AI agent loops.
-- **[univer-workspace](https://github.com/dream-num/univer-workspace)** `★ 2.2k` · Open-source office workspace where people and AI agents create, collaborate and review.
-- **[officedex](https://github.com/officecli/officedex)** `★ 999` · AI-native office platform for documents, slides and spreadsheets.
+- **[officelab](https://github.com/dream-num/officelab)** `★ 2.2k` · Open-source office workspace where people and AI agents create, collaborate and review.
+- **[officedex](https://github.com/officecli/officedex)** `★ 1k` · AI-native office platform for documents, slides and spreadsheets.
 - **[HermesOffice](https://github.com/criptogus/HermesOffice)** `★ 650` · Open-source AI office suite that edits Word, Excel, PowerPoint, PDF and Markdown files.
-- **[awesome-microsoft-copilot-prompts](https://github.com/kesslernity/awesome-microsoft-copilot-prompts)** `★ 613` · Library of 573 prompts for Microsoft 365 Copilot, Office apps and Copilot Studio.
-- **[huashu-excel](https://github.com/alchaincyf/huashu-excel)** `★ 497` · Skill for the full Excel workflow: sheet checks, cleaning, analysis, reconciliation and delivery.
+- **[awesome-microsoft-copilot-prompts](https://github.com/kesslernity/awesome-microsoft-copilot-prompts)** `★ 614` · Library of 573 prompts for Microsoft 365 Copilot, Office apps and Copilot Studio.
+- **[huashu-excel](https://github.com/alchaincyf/huashu-excel)** `★ 500` · Skill for the full Excel workflow: sheet checks, cleaning, analysis, reconciliation and delivery.
 - **[ExcelGPT](https://github.com/Asterecho/ExcelGPT)** `★ 360` · ChatGPT for Excel, built on ExcelDNA.
 - **[DispatchMail](https://github.com/dbish/DispatchMail)** `★ 188` · Open-source, locally run AI email assistant that currently uses OpenAI for queries.
-- **[AI-in-One-Dashboard](https://github.com/microsoft/AI-in-One-Dashboard)** `★ 115` · Power BI dashboard and app for Microsoft 365 Copilot, Copilot Chat and agent adoption.
-- **[awesome-gemini-spark-skills](https://github.com/aiagentslibrary/awesome-gemini-spark-skills)** `★ 86` · Reusable Gemini Spark skills for Google Workspace workflows in Gmail, Calendar, Drive and Docs.
+- **[AI-in-One-Dashboard](https://github.com/microsoft/AI-in-One-Dashboard)** `★ 116` · Power BI dashboard and app for Microsoft 365 Copilot, Copilot Chat and agent adoption.
+- **[awesome-gemini-spark-skills](https://github.com/aiagentslibrary/awesome-gemini-spark-skills)** `★ 88` · Reusable Gemini Spark skills for Google Workspace workflows in Gmail, Calendar, Drive and Docs.
 - **[CoworkDashboard](https://github.com/microsoft/CoworkDashboard)** `★ 16` · Copilot Cowork skill pair that turns de-identified time-savings input into team ROI dashboards.
 - **[clickup-intelligence-skill](https://github.com/Alpha-Park/clickup-intelligence-skill)** `★ 1` · GenPark skill that automates project management and queries ClickUp workspace knowledge bases.
 
@@ -316,9 +316,9 @@ Docs, sheets and dashboards, done by agents.
 ### AI for IT and ops
 
 - **[opensre](https://github.com/Tracer-Cloud/opensre)** `★ 18.4k` · **Top pick.** Open-source toolkit for building AI SRE agents.
-- **[AiSOC](https://github.com/beenuar/AiSOC)** `★ 9.1k` · AI security operations center with alert fusion and LLM-agent triage for blue teams.
-- **[OmniDispatch](https://github.com/AsyncAwait547/OmniDispatch)** `★ 82` · Multi-agent system that flags infrastructure incidents from IoT data and routes field technicians.
-- **[AI-Factory-Operations-Agent](https://github.com/NVIDIA/AI-Factory-Operations-Agent)** `★ 56` · Deploys AI agents that investigate cluster issues and run governed AI factory operations.
+- **[AiSOC](https://github.com/beenuar/AiSOC)** `★ 9.3k` · AI security operations center with alert fusion and LLM-agent triage for blue teams.
+- **[OmniDispatch](https://github.com/AsyncAwait547/OmniDispatch)** `★ 83` · Multi-agent system that flags infrastructure incidents from IoT data and routes field technicians.
+- **[AI-Factory-Operations-Agent](https://github.com/NVIDIA/AI-Factory-Operations-Agent)** `★ 57` · Deploys AI agents that investigate cluster issues and run governed AI factory operations.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -330,23 +330,23 @@ Find the job, learn the skill.
 
 ### Jobs and hiring
 
-- **[career-ops](https://github.com/career-ops-hq/career-ops)** `★ 89.4k` · **Top pick.** Job search agent that scans job boards and scores each job 1 to 5 against your CV.
-- **[ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** `★ 76.5k` · Job search framework on Claude Code that evaluates postings and tailors applications.
-- **[reactive-resume](https://github.com/reactive-resume/reactive-resume)** `★ 46.7k` · Privacy-focused open-source resume builder with an MCP server and agent skills.
+- **[career-ops](https://github.com/career-ops-hq/career-ops)** `★ 89.9k` · **Top pick.** Job search agent that scans job boards and scores each job 1 to 5 against your CV.
+- **[ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** `★ 76.8k` · Job search framework on Claude Code that evaluates postings and tailors applications.
+- **[reactive-resume](https://github.com/reactive-resume/reactive-resume)** `★ 46.8k` · Privacy-focused open-source resume builder with an MCP server and agent skills.
 - **[Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent)** `★ 32.9k` · Automated bot that searches job boards and submits applications matched to your resume.
-- **[Resume-Matcher](https://github.com/srbhr/Resume-Matcher)** `★ 29.6k` · Local tool for building resumes, PDFs and cover letters with support for 100+ LLMs.
+- **[Resume-Matcher](https://github.com/srbhr/Resume-Matcher)** `★ 29.7k` · Local tool for building resumes, PDFs and cover letters with support for 100+ LLMs.
 - **[hiring-agent](https://github.com/interviewstreet/hiring-agent)** `★ 7.4k` · AI agent that evaluates and scores resumes.
-- **[cv-santiago](https://github.com/santifer/cv-santiago)** `★ 883` · Interactive CV with an AI chat avatar, built with React 19, TypeScript and the Claude API.
+- **[cv-santiago](https://github.com/santifer/cv-santiago)** `★ 885` · Interactive CV with an AI chat avatar, built with React 19, TypeScript and the Claude API.
 - **[offer-toolkit-skill](https://github.com/yanliudesign/offer-toolkit-skill)** `★ 598` · Claude skill bundle for job hunting: JD decoder, resume builder and interview prep.
-- **[DACH-data-job-market](https://github.com/Chrisinho8/DACH-data-job-market)** `★ 244` · Tracks AI and data job postings in DACH with a Databricks pipeline and links to listings.
+- **[DACH-data-job-market](https://github.com/Chrisinho8/DACH-data-job-market)** `★ 249` · Tracks AI and data job postings in DACH with a Databricks pipeline and links to listings.
 - **[JobFinderOS](https://github.com/matthewprice/JobFinderOS)** `★ 243` · Claude Code agents that poll job boards, score roles, prep interviews and draft outreach.
 
 ### Tutors and classrooms
 
-- **[DeepTutor](https://github.com/HKUDS/DeepTutor)** `★ 68.2k` · **Top pick.** AI tutor for lifelong personalized learning.
-- **[OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** `★ 47.9k` · Open multi-agent interactive classroom for an immersive learning experience.
+- **[DeepTutor](https://github.com/HKUDS/DeepTutor)** `★ 68.6k` · **Top pick.** AI tutor for lifelong personalized learning.
+- **[OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** `★ 48.5k` · Open multi-agent interactive classroom for an immersive learning experience.
 - **[Mr.-Ranedeer-AI-Tutor](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor)** `★ 29.5k` · GPT-4 tutor prompt for customizable, personalized learning.
-- **[learnharness](https://github.com/amosblomqvist/learnharness)** `★ 18.4k` · Agent harness that helps you learn difficult things.
+- **[learnharness](https://github.com/amosblomqvist/learnharness)** `★ 18.8k` · Agent harness that helps you learn difficult things.
 - **[os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** `★ 7.9k` · Open graph of 1,855 primary-school micro-topics with prerequisites and an agent skill for lessons.
 - **[codebase-to-course](https://github.com/zarazhangrui/codebase-to-course)** `★ 5.9k` · Claude Code skill that turns any codebase into an interactive single-page HTML course.
 - **[vibe-wise](https://github.com/nykooi1/vibe-wise)** `★ 4.5k` · Claude Code and Codex plugin that teaches you to build while the AI writes the code.
@@ -358,9 +358,9 @@ Find the job, learn the skill.
 ### Founders and strategy
 
 - **[slavingia/skills](https://github.com/slavingia/skills)** `★ 11.4k` · **Top pick.** Agent skills based on Sahil Lavingia's book The Minimalist Entrepreneur.
-- **[founder-skill](https://github.com/Jakeschincariol/founder-skill)** `★ 6.8k` · Eleven Claude skills that test a business idea before launch, including an advisory board.
+- **[founder-skill](https://github.com/Jakeschincariol/founder-skill)** `★ 7k` · Eleven Claude skills that test a business idea before launch, including an advisory board.
 - **[The-HustleGPT-Challenge](https://github.com/jtmuller5/The-HustleGPT-Challenge)** `★ 2.1k` · Challenge to build a startup with an AI co-founder.
-- **[focus-group](https://github.com/bradautomates/focus-group)** `★ 37` · Skill that clones customers from sales-call transcripts and runs them as a standing focus group.
+- **[focus-group](https://github.com/bradautomates/focus-group)** `★ 38` · Skill that clones customers from sales-call transcripts and runs them as a standing focus group.
 - **[founder-wiki](https://github.com/VishalRohra/founder-wiki)** `★ 9` · Startup knowledge base for AI agents built from YC videos, essays and founder interviews.
 
 <sub><a href="#contents">back to contents</a></sub>
@@ -378,7 +378,7 @@ AI for health, law, commerce and real estate.
 - **[MedicalGPT](https://github.com/shibing624/MedicalGPT)** `★ 5.9k` · Pipeline to train medical language models with continued pretraining, SFT and RLHF.
 - **[Doctor-Dignity](https://github.com/llSourcell/Doctor-Dignity)** `★ 3.8k` · Offline, cross-platform medical LLM described as able to pass the US Medical Licensing Exam.
 - **[legal-prompts-for-gpt](https://github.com/ttttccxxui/legal-prompts-for-gpt)** `★ 389` · Open-source collection of legal prompts for GPT.
-- **[nejm-brain-to-text](https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text)** `★ 137` · Code for the Brain-to-Text '25 competition and a speech neuroprosthesis paper.
+- **[nejm-brain-to-text](https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text)** `★ 136` · Code for the Brain-to-Text '25 competition and a speech neuroprosthesis paper.
 - **[atticus](https://github.com/jdai-ca/atticus)** `★ 57` · Privacy-focused desktop app that uses AI to assist businesses with legal work.
 
 ### Commerce, real estate and support
@@ -386,9 +386,9 @@ AI for health, law, commerce and real estate.
 - **[commerce-agents](https://github.com/anthropics/commerce-agents)** `★ 3.6k` · **Top pick.** Reference blueprint for shopping and merchant agents built with Claude.
 - **[crm](https://github.com/trycompai/crm)** `★ 12.5k` · Open-source CRM designed for AI agents.
 - **[DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)** `★ 5.8k` · Self-hosted CRM whose AI agents answer, qualify and sell on WhatsApp, via WAHA or Meta's Cloud API.
-- **[eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)** `★ 1.7k` · E-commerce skills for AI agents covering product research, marketing automation and supply chain.
+- **[eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)** `★ 1.8k` · E-commerce skills for AI agents covering product research, marketing automation and supply chain.
 - **[amazon-sorftime-research-MCP-skill](https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill)** `★ 1.5k` · Agent skill for Amazon product research: listing analysis, keywords, bad reviews and market surveys.
-- **[skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects)** `★ 502` · Claude Code skills for architecture, real estate and workplace strategy.
+- **[skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects)** `★ 506` · Claude Code skills for architecture, real estate and workplace strategy.
 - **[claude-for-commerce-examples](https://github.com/Shopify/claude-for-commerce-examples)** `★ 156` · Shopify versions of Anthropic's commerce-agents blueprint, such as a storefront shopping agent.
 - **[recommerce](https://github.com/budna-marketplace/recommerce)** `★ 17` · Agent skills that help with second-hand buying and selling decisions.
 - **[iris-receptionist](https://github.com/Nix4444/iris-receptionist)** `★ 3` · Real-time AI receptionist for a doctor's clinic that takes live Twilio calls through Ultravox.
@@ -397,7 +397,7 @@ AI for health, law, commerce and real estate.
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,513 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,512 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
@@ -421,7 +421,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 4. Inside a section: top picks first, then by stars.
 5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
-Star counts as of 2026-12-19. 4 archived repos are left out.
+Star counts as of 2026-12-22. 4 archived repos are left out.
 
 ## Contribute
 
